@@ -1,6 +1,6 @@
 UML:
 Login Activity Diagram
-![](UML/LoginActivityDiagaram.png)
+![](https://github.com/agrov/Student-Grade-Prediction-Model/blob/master/UML/LoginActivityDiagaram.png)
 
 
 <b>Metrics:</b><br>
