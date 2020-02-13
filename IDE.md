@@ -1,6 +1,6 @@
 I used Spyder to write, debug and test my python codes. For HTML,CSS and Javascript, I used Notepad++ text editor. As this task point focuses on Integrated Development environment, I have explained Spyder in detail below:
 
-<b>Spyder<b> is an open source cross-platform IDE for scientific programming in Python language.Spyder is extensible with third-party plugins includes support for interactive tools for data inspection and embeds Python-specific code quality assurance and introspection instruments, such as Pyflakes, Pylint.
+<b>Spyder</b> is an open source cross-platform IDE for scientific programming in Python language.Spyder is extensible with third-party plugins includes support for interactive tools for data inspection and embeds Python-specific code quality assurance and introspection instruments, such as Pyflakes, Pylint.
 
 Spyder has keyboard shortcuts for most of its commands related to editing, navigation,debugging,etc. Below mentioned are some of my favorite shortcuts:
 1. F5-Run file (complete program)
