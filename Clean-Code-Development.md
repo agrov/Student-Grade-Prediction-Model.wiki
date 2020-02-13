@@ -7,16 +7,16 @@
 5) As shown below, the naming of variables in my code is intuitive.
 ![](https://github.com/agrov/Student-Grade-Prediction-Model/blob/master/UML/clean_code3.PNG)
 
-Below are 10 points from my cheat sheet for clean code development:
+Below are a few points from my cheat sheet for clean code development:
 1. Be Precise.
 2. Choose Descriptive names
 3. Name methods using verbs
 4. Name classes using nouns
 5. Delete unused things
-5. Add comments for better readability of the user
-5. Make a clean structure for the project
-6. Replace Magic Numbers and Strings with named constants to give them a meaningful name
-7. Be Consistent. Use same variable names for same concepts
-8. Always unit test boundaries
-9. Avoid duplication of code
-10. Always look for the root cause of a problem
+6. Add comments for better readability of the user
+7. Make a clean structure for the project
+8. Replace Magic Numbers and Strings with named constants to give them a meaningful name
+9. Be Consistent. Use same variable names for same concepts
+10. Always unit test boundaries
+11. Avoid duplication of code
+12. Always look for the root cause of a problem
