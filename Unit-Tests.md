@@ -13,10 +13,11 @@ Unit tests for my Flask Application can be found as: FlaskWithMongoDB-master/uni
 
 One of the tests that I implemented was to validate the values in Gender Variable. I wrote the below mentioned function for the same:
 
-def test_valid_gender_values(self):
+    def test_valid_gender_values(self):
         cursor=stu_col.find({})
         stu_col1=stu_col.find({})
         for i in stu_col1:
             self.assertIn(i['Gender'],'M|F')
+
 
 All other unit tests which I used can be found in file unit_test.py
