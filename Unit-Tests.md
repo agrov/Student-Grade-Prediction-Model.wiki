@@ -1,0 +1,1 @@
+Unit tests for my Flask Application can be found as: FlaskWithMongoDB-master/unit_test.py. I used Python's famous unittest library for writing the unit tests for my project.The unittest module provides a rich set of tools for constructing and running tests.
