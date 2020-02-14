@@ -1,4 +1,4 @@
-Unit tests for my Flask Application can be found as: FlaskWithMongoDB-master/unit_test.py. I used Python's famous unittest library for writing the unit tests for my project.The unittest module provides a rich set of tools for constructing and running tests.I also used MockupDB to test my application. I set up the tests using the below function:
+Unit tests for my Flask Application can be found under FlaskWithMongoDB-master/unit_test.py. I used Python's famous <b>unittest</b> library for writing the unit tests for my project.The unittest module provides a rich set of tools for constructing and running tests.I also used <b>MockupDB</b> to test my application. It is a Mock server for testing MongoDB clients and creating MongoDB Wire Protocol servers.I set up the tests using the below function:
 
     def setUp(self):
         app.config['TESTING'] = True
